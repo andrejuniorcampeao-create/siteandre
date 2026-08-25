@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 55px;
+}
+
+.card {
+    background: #222;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #000;
+}
+
+.card h2 {
+    color: #ff3333;
+}
+
+#mensagem {
+    margin-top: 40px;
+    font-size: 30px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    background: #e00000;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff3333;
+}
